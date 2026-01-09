@@ -24,4 +24,4 @@ Este projeto foi feito para avaliação de desempenho (faturamento, categorias, 
 
 ---
 
-Projeto desenvolvido para praticar Análise de Dados com Python, utilizando as bibliotecas Pandas e Matplotlib.
+Projeto prático de Python para Data Science. Focado em análise exploratória e tratamento de dados.
